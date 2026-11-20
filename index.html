@@ -100,19 +100,19 @@ const SITE_CONFIG = {
       experience: "25+ years of experience",
       bio: "With years of experience in dentistry, Dr Shubha believes in providing honest, ethical and compassionate dental care. Every patient is treated with personal attention, transparency and a commitment to doing what is best for their oral health. The focus is on building long-term relationships through trusted treatment, family-friendly care and affordable solutions.",
       highlights: [
-        "[Certification or highlight 1]",
-        "[Certification or highlight 2]",
-        "[Certification or highlight 3]"
+        "BDS in March 1998, Karnataka State Dental Association",
+        "CDE program on Implant Asthetics, Indian Dental Association",
+        "Crush The Crave, Cipla Pharmaceuticals Ltd."
       ]
     },
 
     /* SPECIALISTS — copy one { ... }, block to add another, delete one to remove it */
     specialistsTitle: "Our Specialists",
     specialists: [
-      { photo: "images/Dr Priyanka.jpg", name: "Dr Priyanka", specialty: "Consultant Paediatric Dentist", qualifications: "6+ years of experience in Paediatric Dentistry." },
-      { photo: "images/Dr Smitha Image.jpg", name: "Dr Smitha D", specialty: "Conservative dentist and Endodontist", qualifications: "12+ years of clinical experience in Endodontics." },
+      { photo: "images/Dr Laxmikanth image.avif", name: "Dr Laxmikanth", specialty: "Orthodontist", qualifications: "22+ years or experience in Orthodontics." },
       { photo: "images/ranjit singh original.jpg", name: "Dr B.Ranjit Singh", specialty: "Consulting Oral and Maxillofacial Surgeon", qualifications: "20+ Years of Clinical Experience" },
-      { photo: "", name: "Dr Laxmikanth", specialty: "Orthodontist", qualifications: "22+ years or experience in Orthodontics." }
+      { photo: "images/Dr Smitha Image.jpg", name: "Dr Smitha D", specialty: "Conservative dentist and Endodontist", qualifications: "12+ years of clinical experience in Endodontics." },
+      { photo: "images/Dr Priyanka.jpg", name: "Dr Priyanka", specialty: "Consultant Paediatric Dentist", qualifications: "6+ years of experience in Paediatric Dentistry." },
     ],
 
     /* SUPPORT STAFF — optional. Leave the list empty [] and the section is hidden.
@@ -193,8 +193,9 @@ const SITE_CONFIG = {
      If you change one, change the other to match (times in 24-hour format). */
   hours: {
     display: [
-      { days: "Monday – Saturday", times: ["10:30 am – 1:30 pm", "5:00 pm – 7:00 pm"] },
-      { days: "Sunday",            times: ["Closed"] }
+      { days: "Monday – Friday", times: ["10:30 am – 2:00 pm", "6:00 pm – 8:00 pm"] },
+      { days: "Saturday", times:["10:30 - 2:00 pm"]},
+      { days: "Sunday",            times: ["Only on appointments"] }
     ],
     schema: [
       { days: ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], opens: "10:30", closes: "13:30" },
@@ -714,7 +715,7 @@ footer.site .container{position:relative;z-index:2}
         </details>
         <details class="faq-item reveal" style="--i:1">
           <summary>What are the clinic timings?</summary>
-          <div class="faq-a"><p>Monday – Saturday: 10:30 am – 1:30 pm and 5:00 pm – 7:00 pm. Sunday: Closed.</p></div>
+          <div class="faq-a"><p>Monday – Saturday: 10:30 am – 1:30 pm and 5:00 pm – 7:00 pm. Sunday: Only on appointments.</p></div>
         </details>
         <details class="faq-item reveal" style="--i:2">
           <summary>How can I book an appointment?</summary>
