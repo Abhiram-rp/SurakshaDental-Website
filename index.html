@@ -3,14 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Suraksha Dental Clinic | Dentist in Nagarbhavi, Bengaluru</title>
-<meta name="description" content="Suraksha Dental Clinic, Nagarbhavi Road, Bengaluru. Orthodontics, endodontics, prosthodontics, periodontics, implants and cosmetic dentistry, oral surgery and pediatric dentistry.">
+<title>Suraksha Dental Clinic | Dentist in Nagarbhavi</title>
+<meta name="description" content="Suraksha Dental Clinic in Nagarbhavi, Bengaluru offers orthodontics, root canal treatment, dental implants, oral surgery and care for children. Call to book.">
 <meta name="theme-color" content="#1E3A78">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Suraksha Dental Clinic | Precision Dentistry. Exceptional Care.">
-<meta property="og:description" content="Specialist dental care under one roof in Nagarbhavi, Bengaluru.">
+<meta property="og:title" content="Suraksha Dental Clinic | Dentist in Nagarbhavi">
+<meta property="og:description" content="Suraksha Dental Clinic in Nagarbhavi, Bengaluru offers orthodontics, root canal treatment, dental implants, oral surgery and care for children. Call to book.">
 <meta property="og:locale" content="en_IN">
-<!-- When the site has a real domain, add: <link rel="canonical" href="https://your-domain.com/"> and <meta property="og:url" ...> -->
+<!-- SEO DOMAIN MIGRATION: when switching to a custom domain, update this page canonical and og:url hostname, plus robots.txt and sitemap.xml. -->
+<link rel="canonical" href="https://surakshadental.netlify.app/">
+<meta property="og:url" content="https://surakshadental.netlify.app/">
+
 
 <script>document.documentElement.classList.add('js');</script>
 
@@ -93,7 +96,7 @@ const SITE_CONFIG = {
 
     /* PRIMARY DOCTOR — shown large at the top */
     lead: {
-      photo: "images/Dr Shubha.png",
+      photo: "images/dr-shubha.webp",
       name: "Dr Shubha N C",
       role: "Founder & Chief Consultant",
       qualifications: "BDS",
@@ -170,11 +173,11 @@ const SITE_CONFIG = {
   gallery: {
     title: "Our Clinic",
     intro: "A calm, clean and comfortable space, designed around your care.",
-    /* src: "images/clinic-1.jpg" for a real photo. Empty src shows a placeholder tile. */
+    /* src: "images/Clinic-1.webp" for a real photo. Empty src shows a placeholder tile. */
     items: [
-      { src: "images/Clinic-1.webp", alt: "Reception area",  caption: "[Clinic photo: reception]" },
-      { src: "images/Clinic-2.webp", alt: "",  caption: "[Clinic photo: treatment room]" },
-      { src: "images/Clinic-3.webp", alt: "",    caption: "[Clinic photo: waiting area]" }
+      { src: "images/Clinic-1.webp", alt: "Dental treatment room with two dental chairs", caption: "Dental treatment room" },
+      { src: "images/Clinic-2.webp", alt: "Dental treatment chair beside the clinic window", caption: "Treatment chair by the clinic window" },
+      { src: "images/Clinic-3.webp", alt: "Dental treatment room counter and wash basins", caption: "Treatment room counter" }
     ]
   },
 
@@ -194,12 +197,13 @@ const SITE_CONFIG = {
   hours: {
     display: [
       { days: "Monday – Friday", times: ["10:30 am – 2:00 pm", "6:00 pm – 8:00 pm"] },
-      { days: "Saturday", times:["10:30 - 2:00 pm"]},
+      { days: "Saturday", times: ["10:30 am – 2:00 pm"] },
       { days: "Sunday",            times: ["Only on appointments"] }
     ],
     schema: [
-      { days: ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], opens: "10:30", closes: "13:30" },
-      { days: ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], opens: "17:00", closes: "19:00" }
+      { days: ["Monday","Tuesday","Wednesday","Thursday","Friday"], opens: "10:30", closes: "14:00" },
+      { days: ["Monday","Tuesday","Wednesday","Thursday","Friday"], opens: "18:00", closes: "20:00" },
+      { days: ["Saturday"], opens: "10:30", closes: "14:00" }
     ]
   }
 };
@@ -715,7 +719,7 @@ footer.site .container{position:relative;z-index:2}
         </details>
         <details class="faq-item reveal" style="--i:1">
           <summary>What are the clinic timings?</summary>
-          <div class="faq-a"><p>Monday – Saturday: 10:30 am – 1:30 pm and 5:00 pm – 7:00 pm. Sunday: Only on appointments.</p></div>
+          <div class="faq-a"><p>Monday – Friday: 10:30 am – 2:00 pm and 6:00 pm – 8:00 pm. Saturday: 10:30 am – 2:00 pm. Sunday: Only on appointments.</p></div>
         </details>
         <details class="faq-item reveal" style="--i:2">
           <summary>How can I book an appointment?</summary>

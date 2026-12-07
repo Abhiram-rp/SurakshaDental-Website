@@ -28,13 +28,14 @@
 
   var LINKS = {
     whatsappCommunity: '',
-    instagram: '',
+    instagram: 'https://www.instagram.com/clinic_surakshadental/',
     googleReviews: ''
   };
 
   var HOURS = [
-    { days: 'Monday \u2013 Saturday', times: ['10:30 am \u2013 1:30 pm', '5:00 pm \u2013 7:00 pm'] },
-    { days: 'Sunday', times: ['Closed'] }
+    { days: 'Monday – Friday', times: ['10:30 am – 2:00 pm', '6:00 pm – 8:00 pm'] },
+    { days: 'Saturday', times: ['10:30 am – 2:00 pm'] },
+    { days: 'Sunday', times: ['Only on appointments'] }
   ];
 
   var HOME = 'index.html';

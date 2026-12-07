@@ -1,0 +1,4 @@
+# SEO DOMAIN MIGRATION: update this hostname and sitemap.xml when switching to a custom domain.
+User-agent: *
+Allow: /
+Sitemap: https://surakshadental.netlify.app/sitemap.xml

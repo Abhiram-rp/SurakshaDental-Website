@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SEO DOMAIN MIGRATION: replace the temporary Netlify hostname in every loc below when switching to a custom domain. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://surakshadental.netlify.app/</loc></url>
+  <url><loc>https://surakshadental.netlify.app/service-endodontics.html</loc></url>
+  <url><loc>https://surakshadental.netlify.app/service-implants-cosmetic-dentistry.html</loc></url>
+  <url><loc>https://surakshadental.netlify.app/service-oral-maxillofacial-surgery.html</loc></url>
+  <url><loc>https://surakshadental.netlify.app/service-oral-medicine-radiology.html</loc></url>
+  <url><loc>https://surakshadental.netlify.app/service-orthodontics.html</loc></url>
+  <url><loc>https://surakshadental.netlify.app/service-pediatric-dentistry.html</loc></url>
+  <url><loc>https://surakshadental.netlify.app/service-periodontics.html</loc></url>
+  <url><loc>https://surakshadental.netlify.app/service-prosthodontics.html</loc></url>
+</urlset>

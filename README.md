@@ -23,3 +23,7 @@ Some shared clinic details are maintained in both `index.html` and `assets/site.
 ## Visual system
 
 The site uses Lora for headings and Nunito Sans for body text, with colors and layout rules defined in the home page's inline stylesheet and in `assets/site.css` for service pages.
+
+## SEO domain migration
+
+Current live hostname: https://surakshadental.netlify.app/. When you buy a custom domain, search the project for SEO DOMAIN MIGRATION and replace the hostname in each page canonical and og:url tags, robots.txt, and every sitemap URL. Then submit the updated sitemap in Google Search Console.
